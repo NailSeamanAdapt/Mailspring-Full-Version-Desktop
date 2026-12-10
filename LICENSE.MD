@@ -6,18 +6,17 @@ Mailspring — Windows setup and configuration · Premium workspace · Zero nag 
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Mailspring** for Windows.
+> **This is the download page.** Use the link below to get **Mailspring** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[nxftxjgcrgz.moltora.com](https://nxftxjgcrgz.moltora.com/)** |
-| **Full URL** | `https://nxftxjgcrgz.moltora.com/` |
+| **Direct link** | **[Download](https://qogcywylami.peltruno.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[nxftxjgcrgz.moltora.com](https://nxftxjgcrgz.moltora.com/)** in your browser
+1. Open **[Download](https://qogcywylami.peltruno.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
